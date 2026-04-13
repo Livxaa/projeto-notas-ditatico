@@ -1,0 +1,22 @@
+{
+  "name": "projeto-notas-express-didatico",
+  "version": "1.0.0",
+  "description": "Projeto didático em Node.js com Express para leitura de notas por dia",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "javascript",
+    "didatico"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
